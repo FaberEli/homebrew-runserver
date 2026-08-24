@@ -70,6 +70,12 @@ class Runserver < Formula
     run [opt_bin/"runserver", "web"]
     keep_alive true
     run_at_load true
+    # launchd inherits an essentially empty PATH (/usr/bin:/bin/...).
+    # runserver needs a node runtime on PATH, so we forward the PATH
+    # the user had at `brew install` time. Users with vmr/asdf/nix
+    # get their toolchains picked up; users with Homebrew's node also
+    # work because /opt/homebrew/bin is in PATH.
+    environment_variables PATH: ENV["PATH"]
     log_path var/"log/runserver.log"
     error_log_path var/"log/runserver.error.log"
     working_dir HOMEBREW_PREFIX
