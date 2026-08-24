@@ -1,8 +1,8 @@
 class Runserver < Formula
   desc "Local services manager for recorded open-source projects (DeepSeek Harness, SillyTavern, llamactl, zim-mcp-server) — Web UI on :12345"
   homepage "https://github.com/FaberEli/RunServer"
-  url "https://github.com/FaberEli/RunServer/archive/refs/tags/v0.3.3.tar.gz"
-  sha256 "94f4d0e4595b963495a9481859f8020920768e9de39f7deffdaa2d3b3bca4e06"
+  url "https://github.com/FaberEli/RunServer/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 ""
   license "MIT"
 
   # RunServer is a pure Node.js ESM project — no native code, no build
